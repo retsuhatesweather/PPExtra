@@ -1,11 +1,11 @@
-Material 3 DayNight Dark Theme
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools">
-<!-- Material 3 DayNight dark theme for API 31+ -->
-<style name="Theme.App" parent="Theme.Material3.DayNight">
-<!-- Customize your dark theme Material 3 attributes here -->
-<item name="colorPrimary">@color/md_theme_dark_primary</item>
-<item name="colorOnPrimary">@color/md_theme_dark_on_primary</item>
-<item name="colorPrimaryContainer">@color/md_theme_dark_primary_container</item>
-<item name="colorOnPrimaryContainer">@color/md_theme_dark_on_primary_container</item>
+<resources>
+    <style name="Theme.PipePipe" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/dark_youtube_primary_color</item>
+        <item name="colorSecondary">@color/dark_youtube_accent_color</item>
+        <item name="android:colorBackground">@color/dark_background_color</item>
+        <item name="colorSurface">@color/dark_dialog_background_color</item>
+        <item name="android:statusBarColor">@color/dark_background_color</item>
+        <item name="android:navigationBarColor">@color/dark_background_color</item>
+    </style>
 </resources>
